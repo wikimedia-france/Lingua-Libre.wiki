@@ -21,6 +21,6 @@ Welcome to the Lingua-Libre wiki!
 | Devs | Share vision for software architecture | Now | 3/5
 | Orga & Com | ? | | ?/5
 | Researchers | Curate words lists<br>Train others in data collection and frequency list building | Asap | 4/5
-| Recorders | Produce 30-50k audio in | Jun/Jul. | 5/5
+| Recorders | Produce 30-50k audio in 2 months | Jun/Jul. | 5/5
 
 ### Other pages ###
