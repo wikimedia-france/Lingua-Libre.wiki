@@ -13,6 +13,7 @@ Welcome to the Lingua-Libre wiki!
 | Hugo    | @hugolpz | Wikifourmis, cheering up the team | Paris, Bordeaux, Bayonne |
 | Lucas   | @Lyokoi  | Specialistes langues régionales, Projet langues de France, coordination with linguistes | Lyon |
 | Nicolas | @zmoostik | Main developpeur, UI, Audio processing, algorithm | Paris |
+
 New comers are welcomed in the top ! :D 
 
 ### Developments ###
