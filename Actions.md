@@ -1,11 +1,11 @@
 ### 2017 Vienna Hackathon
 #### In Vienna
 More have been achieved than I expected.
-* Shrinivasan has made great progresses on the smart pipeline to send audio files to commons. This will be super useful. Thanks you ! :)
-* Pablo did lot of maintenance and docker's set up to prepare better international collaboration. He benevolently tutored the Vienna dev team, technically on boarding Shrinivasan, Dafna, and Praveen. Thanks a lot to you Pablo :)
-* Dafna worked on right-to-left languages, to revert the way it is read.
-* Praveen started to learn and is interested in Telugu language.
-* Hugo has increase awareness about the project.
+* **Shrinivasan** has made great progresses on the smart pipeline to send audio files to commons. This will be super useful. Thanks you ! :)
+* **Pablo** did lot of maintenance and docker's set up to prepare better international collaboration. He benevolently tutored the Vienna dev team, technically on boarding Shrinivasan, Dafna, and Praveen. Thanks a lot to you Pablo :)
+* **Dafna** worked on right-to-left languages, to revert the way it is read.
+* **Praveen** started to learn and is interested in Telugu language.
+* **Hugo** has increase awareness about the project.
 
 #### In Paris
 The French team met up the following Tuesday evening to debrief and redirect our efforts. We are organizing so new comers can take the place they wish in the project.
