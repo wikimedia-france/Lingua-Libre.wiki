@@ -41,4 +41,6 @@ New comers are welcomed in the top ! :D
 | Researchers | Curate words lists<br>Train others in data collection and frequency list building | Asap | 4/5
 | Recorders | Produce 30-50k audio in 2 months before Wikimania | Jun/Jul. | 5/5
 
-### Other pages ###
+### Other pages
+* [/R&D](https://meta.wikimedia.org/wiki/Wikimédia_France/Groupes_de_travail/Groupes_thématiques/Lingua_Libre/R&D)
+* [/Agenda](https://meta.wikimedia.org/wiki/Wikimédia_France/Groupes_de_travail/Groupes_thématiques/Lingua_Libre/Agenda)
