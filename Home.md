@@ -1,6 +1,9 @@
 Welcome to the Lingua-Libre wiki!
 
-### Team ###
+### To do
+* [Milestones > "Pre-Montreal"](../milestone/3)
+
+### Contributors
 | Name | Pseudo | Role | Can demo in... |
 | ------- | ------- | ------ | ------ |
 | Shrinivasan | @ | EN, Tamil, Wikt ;  Dev. LL=>Commons module | Chennai
