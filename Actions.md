@@ -1,6 +1,6 @@
 ### 2017 Vienna Hackathon
 #### In Vienna
-More have been achieved than I expected.
+More have been achieved than I expected. The following people lead respective offensives upon the project :+1: 
 * **Shrinivasan** has made great progresses on the smart pipeline to send audio files to commons. This will be super useful. Thanks you ! :)
 * **Pablo** did lot of maintenance and docker's set up to prepare better international collaboration. He benevolently tutored the Vienna dev team, technically on boarding Shrinivasan, Dafna, and Praveen. Thanks a lot to you Pablo :)
 * **Dafna** worked on right-to-left languages, to revert the way it is read.
@@ -15,6 +15,20 @@ The French team met up the following Tuesday evening to debrief and redirect our
 * The **linguistic research team** (Hugo) pushed forward little researches in [corpus and frequency lists building, including `grep` script](../issues/4).
 * A **recording team** is under construction. After a year of software engineering work, it is time for us to move on the ground (recording studios) and record huge words lists. An unofficial target is to record 30 to 50k audios before the Wikimania. This amount to 10 to 20 sessions of 3 hours.
 
+#### Redefining priorities
+The following priorities have been defined and willfully agreed : 
+* The migration from a French's one man project to an international, github based open source project is to pursue
+* More recording must be done
+* Wikimania and partnerships must be pursued.
+
+On the coding sides : 
+* English language UI
+* LinguaLibre to Commons file sender
+* Download serie of audio by click
+* Login via Wikipedia account
+Are the top priority for pre-Wikimania's sprint.
+
+#### Others
 Please remember to join up the github and commit your improvements so we can review and integrate them to the online system (LinguaLibre.fr).
 
 Below are also 2 nice photographs of the teams :D
