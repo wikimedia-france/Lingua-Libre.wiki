@@ -1,2 +1,2 @@
-[Tutorial](Tutorial (2017))
-[Actions](Actions)
+* [Tutorial](Tutorial (2017))
+* [Actions](Actions)
