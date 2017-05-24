@@ -10,9 +10,9 @@ More have been achieved than I expected.
 #### In Paris
 The French team met up the following Tuesday evening to debrief and redirect our efforts. We are organizing so new comers can take the place they wish in the project.
 
-* The **French dev team** (Nicolas, Lucas) are ready to give review, guidance, and to accept incoming pull requests in an agile way. The 
+* The **French dev team** (Nicolas, Lucas & others) are ready to give review, guidance, and to accept incoming pull requests in an agile way. Documentation for [audio denoising](../issues/29) is available, it could be interesting for a possible telegram bot ;)
 * The **administrative-communication team** (Remy, Hugo) will push for administrative issues, partnerships, and maintenance of the github's issues and wiki. 
-* The **linguistic research team** (Hugo) push forward little researches in [corpus and frequency lists building](../issues/4) and [audio denoising](../issues/29) for a possible telegram bot ;)
+* The **linguistic research team** (Hugo) pushed forward little researches in [corpus and frequency lists building](../issues/4).
 * A **recording team** is under construction. After a year of software engineering work, it is time for us to move on the ground (recording studios) and record huge words lists. An unofficial target is to record 30 to 50k audios before the Wikimania. This amount to 10 to 20 sessions of 3 hours.
 
 Please remember to join up the github and commit your improvements so we can review and integrate them to the online system (LinguaLibre.fr).
