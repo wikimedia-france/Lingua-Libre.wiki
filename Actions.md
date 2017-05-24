@@ -1,6 +1,6 @@
 ### 2017 Vienna Hackathon
 #### In Vienna
-More have been achieved than I expected. The following people lead respective offensives upon the project :+1: 
+More have been achieved than I expected. The following people lead respective offensives upon the project :  
 * **Shrinivasan** has made great progresses on the smart pipeline to send audio files to commons. This will be super useful. Thanks you ! :)
 * **Pablo** did lot of maintenance and docker's set up to prepare better international collaboration. He benevolently tutored the Vienna dev team, technically on boarding Shrinivasan, Dafna, and Praveen. Thanks a lot to you Pablo :)
 * **Dafna** worked on right-to-left languages, to revert the way it is read.
@@ -26,7 +26,7 @@ On the coding sides :
 * LinguaLibre to Commons file sender
 * Download serie of audio by click
 * Login via Wikipedia account
-Are the top priority for pre-Wikimania's sprint.
+Are the top priority for pre-Wikimania's sprint. :+1:
 
 #### Others
 Please remember to join up the github and commit your improvements so we can review and integrate them to the online system (LinguaLibre.fr).
