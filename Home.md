@@ -7,7 +7,7 @@ Welcome to the Lingua-Libre wiki!
 | ----------- | -------- | --------- | --------- |
 | 2017/05/18 | pre-Vienna's hackathon | Ease onboarding | Improve documentation, accessibility, and English support |
 | 2017/05/21 | Vienna's hackathon | Create new users | Showcast slick and accessible documentation, with English support and demo the recording studio to the European community |
-| 2017/08/09 | pre-Montreal's hackathon | Solit product | Complete LinguaLibre with core functionalities |
+| 2017/08/09 | pre-Montreal's hackathon | Solid product | Complete LinguaLibre with core functionalities |
 | 2017/08/13 | pre-Montreal's hackathon | Create new users | Showcast slick and accessible documentation and demo the recording studio to the World community |
 
 
