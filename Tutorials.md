@@ -2,4 +2,4 @@
 - [ ] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
 - [x] [How to denoise with SoX ?](./Denoise%3F)
 - [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
-- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F)
+- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
