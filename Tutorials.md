@@ -1,4 +1,4 @@
 - [ ] [How to use LinguaLibre for massive open audio recording ?](./LinguaLibre?) (screenshot and photograph)
 - [ ] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
 - [x] [How to denoise with SoX ?](./Denoise)
-- [x] [How to generate frequency lists ?](Wordlist?)
+- [x] [How to generate frequency lists ?](./Wordlist?)
