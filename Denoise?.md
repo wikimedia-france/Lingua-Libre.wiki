@@ -30,3 +30,6 @@ According to source :
 ### Sources
 - [How to denoise with SOX ?](https://stackoverflow.com/questions/44159621/)
 - [How To Do Noise Reduction Using ffmpeg And sox](http://www.zoharbabin.com/how-to-do-noise-reduction-using-ffmpeg-and-sox/)
+
+### See also
+- [How to batch split audio files wherever there is silence?](https://stackoverflow.com/questions/20014064/)
