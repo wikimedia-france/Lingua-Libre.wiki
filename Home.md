@@ -10,6 +10,8 @@ Welcome to the Lingua-Libre wiki!
 | 2017/08/09 | pre-Montreal's hackathon | Solid product | Complete LinguaLibre with core functionalities |
 | 2017/08/13 | pre-Montreal's hackathon | Create new users | Showcast slick and accessible documentation and demo the recording studio to the World community |
 
+![Yo!](https://i.stack.imgur.com/eWABx.png)
+
 
 ### Contributors
 | Name | Pseudo | Role | Can demo in... |
