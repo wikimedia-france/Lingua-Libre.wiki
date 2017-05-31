@@ -25,12 +25,13 @@ The following priorities have been defined and willfully agreed :
 * More recording must be done
 * Wikimania and partnerships must be pursued.
 
-On the coding sides : 
-* English language UI
-* LinguaLibre to Commons file sender
-* Download serie of audio by click
-* Login via Wikipedia account
-Are the top priority for pre-Wikimania's sprint. :+1:
+On the coding sides check the [issues tagged as important](https://github.com/wikimedia-france/Lingua-Libre/labels/important) :
+* [#13](https://github.com/wikimedia-france/Lingua-Libre/issues/13) UI in English
+* [#33](https://github.com/wikimedia-france/Lingua-Libre/issues/33) LinguaLibre-to-Commons pipeline 
+* [#2](https://github.com/wikimedia-france/Lingua-Libre/issues/2) Download serie of audios by click
+* [#31](https://github.com/wikimedia-france/Lingua-Libre/issues/31) OATH login via Wikipedia accounts
+
+Are the top priority for pre-Wikimania's sprint so we can sign collaborations with universities (#2), provide the tool to languages-lovers around the world (#13) and share LinguaLibre at the Wikimania (#33, #31).. :+1:
 
 <p align="center">
   <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg" alt="Schematic image"/>
