@@ -19,6 +19,10 @@ The French team met up the following Tuesday evening to debrief and redirect our
 * The **linguistic research team** (Hugo) pushed forward little researches in [corpus and frequency lists building, including shell script](../issues/4).
 * A **recording team** is under construction. After a year of software engineering work, it is time for us to move on the ground (recording studios) and record huge words lists. An unofficial target is to record 30 to 50k audios before the Wikimania. This amount to 10 to 20 sessions of 3 hours.
 
+<p align="center">
+  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg" alt="Schematic image"/>
+</p>
+
 ### Redefining priorities
 The following priorities have been defined and willfully agreed : 
 * The migration from a French's one man project to an international, github based open source project is to pursue
@@ -32,10 +36,6 @@ On the coding sides check the [issues tagged as important](https://github.com/wi
 * [#31](https://github.com/wikimedia-france/Lingua-Libre/issues/31) OATH login via Wikipedia accounts
 
 Are the top priority for pre-Wikimania's sprint so we can sign collaborations with universities (#2), provide the tool to languages-lovers around the world (#13) and share LinguaLibre at the Wikimania (#33, #31).. :+1:
-
-<p align="center">
-  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg" alt="Schematic image"/>
-</p>
 
 ### Others
 Please remember to join up the github and commit your improvements so we can review and integrate them to the online system (LinguaLibre.fr).
