@@ -48,7 +48,7 @@ kad toto 26213
 ```
 
 
-## Data cleanup to lists of {item}s
+## From frequency data to clean list of {item}s
 Most sources provide wordlists with `<word> <number_of_apparitions>` such as : 
 
 #### Input : frequency-list.txt
