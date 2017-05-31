@@ -24,7 +24,7 @@ find -iname '*.txt' -exec cat {} \; | grep -o '\w*' | awk '{a[$1]++}END{for(k in
 ## Data cleanup to lists of {item}s
 Most sources provide wordlists with `<word> <number_of_apparitions>` such as : 
 
-### Input
+### Input : frequency-list.txt
 ```
 aš 39626
 ir 35938
@@ -40,7 +40,7 @@ To clean up, we recommend [sed](http://www.linuxcommand.org/man_pages/sed1.html)
 sed  -E 's/ [0-9]+$//g' frequency-list.txt > words-list.txt
 ```
 
-### Output
+### Output : words-list.txt
 ```
 aš
 ir
