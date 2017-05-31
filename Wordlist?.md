@@ -17,7 +17,7 @@ Some research centers are curating the web to provide large corpuses to linguist
 
 
 
-## Creating frequency data {item}{occurences} from corpus
+## From corpus to frequency data {item}{occurences}
 #### Characters frequency (+sorted!)
 ```
 $ grep -o '\S' myfile.txt | awk '{a[$1]++}END{for(k in a)print k,a[k]}' | sort > myoutput.txt
@@ -32,7 +32,17 @@ $ awk '{a[$1]++}END{for(k in a)print k,a[k]}' RS=" |\n" myfile.txt | sort > myfi
 
 #### On all .txt of a folder and its subfolders
 ```
-find -iname '*.txt' -exec cat {} \; | grep -o '\w*' | awk '{a[$1]++}END{for(k in a)print k,a[k]}' | sort
+find -iname '*.txt' -exec cat {} \; | grep -o '\w*' | awk '{a[$1]++}END{for(k in a)print k,a[k]}' | sort > myfileout.txt
+```
+
+#### Output : myfileout.txt
+```
+aš 39626
+ir 35938
+tai 33361
+tu 21th 28520
+kad toto 26213
+...
 ```
 
 
