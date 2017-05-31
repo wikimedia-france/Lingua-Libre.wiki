@@ -1,4 +1,4 @@
-Nutshell : The system needs one system-user, one speaker, and a list of items to record. One item by line. Items can be any easy to read paragraphs, sentences, words or sign. The most common use-case is to record a comprehensive words list for your target language. Also, for efficiency's sake, it is better to have a frequency list available to record first the most frequent words. After reading this page you will be able to create your own frequency list and cleaned up words list sorted by frequency.
+**Nutshell :** The system needs one system-user, one speaker, and a list of items to record. One item by line. Items can be any easy to read paragraphs, sentences, words or sign. The most common use-case is to record a comprehensive words list for your target language. Also, for efficiency's sake, it is better to have a frequency list available to record first the most frequent words. After reading this page you will be able to create your own frequency list and cleaned up words list sorted by frequency.
 
 ## Getting my corpus
 #### Download or create ?
