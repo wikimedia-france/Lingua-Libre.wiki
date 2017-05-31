@@ -7,6 +7,10 @@ More have been achieved than I expected. The following people lead respective of
 * **Praveen** started to learn and is interested in Telugu language.
 * **Hugo** has increase awareness about the project.
 
+<p align="center">
+  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26642019/9b9a997a-462c-11e7-8149-57f8fa4efe04.jpg" alt="Schematic image"/>
+</p>
+
 #### In Paris
 The French team met up the following Tuesday evening to debrief and redirect our efforts. We are organizing so new comers can take the place they wish in the project.
 
@@ -28,14 +32,16 @@ On the coding sides :
 * Login via Wikipedia account
 Are the top priority for pre-Wikimania's sprint. :+1:
 
-#### Others
+<p align="center">
+  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg" alt="Schematic image"/>
+</p>
+
+### Others
 Please remember to join up the github and commit your improvements so we can review and integrate them to the online system (LinguaLibre.fr).
 
-Below are also 2 nice photographs of the teams :D
+Above are also 2 nice photographs of the teams :D (please tell me if I must blur some faces)
 
 Best regards and big thanks to you !
 
-<p align="center">
-  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26642019/9b9a997a-462c-11e7-8149-57f8fa4efe04.jpg" alt="Schematic image"/>
-  <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg" alt="Schematic image"/>
-</p>
+
+
