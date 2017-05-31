@@ -35,5 +35,5 @@ Below are also 2 nice photographs of the teams :D
 
 Best regards and big thanks to you !
 
-![20170523_194856](https://cloud.githubusercontent.com/assets/1420189/26642018/9b7fbbc8-462c-11e7-90db-a0e0e00a0b39.jpg)
+![20170523_194856](https://cloud.githubusercontent.com/assets/1420189/26643790/cf9a9da0-4632-11e7-85c9-7ad7cee4a0e3.jpg)
 ![20170521_175356](https://cloud.githubusercontent.com/assets/1420189/26642019/9b9a997a-462c-11e7-8149-57f8fa4efe04.jpg)
