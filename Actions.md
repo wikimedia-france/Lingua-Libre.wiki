@@ -19,7 +19,7 @@ The French team met up the following Tuesday evening to debrief and redirect our
 * The **linguistic research team** (Hugo) pushed forward little researches in [corpus and frequency lists building, including shell script](../issues/4).
 * A **recording team** is under construction. After a year of software engineering work, it is time for us to move on the ground (recording studios) and record huge words lists. An unofficial target is to record 30 to 50k audios before the Wikimania. This amount to 10 to 20 sessions of 3 hours.
 
-#### Redefining priorities
+### Redefining priorities
 The following priorities have been defined and willfully agreed : 
 * The migration from a French's one man project to an international, github based open source project is to pursue
 * More recording must be done
