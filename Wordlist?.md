@@ -1,4 +1,4 @@
-## Corpus
+## Getting my corpus
 #### Download or create ?
 You can download available corpuses in your language or collect your own corpus via some datamining.
 Corpuses are easily available for about 60 languages. 
