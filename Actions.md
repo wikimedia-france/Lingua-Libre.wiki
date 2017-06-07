@@ -1,5 +1,5 @@
-### 2017 Vienna Hackathon
-#### In Vienna
+## 2017 Vienna Hackathon
+### In Vienna
 More have been achieved than I expected. The following people lead respective offensives upon the project :  
 * **Shrinivasan** has made great progresses on the smart pipeline to send audio files to commons. This will be super useful. Thanks you ! :)
 * **Pablo** did lot of maintenance and docker's set up to prepare better international collaboration. He benevolently tutored the Vienna dev team, technically on boarding Shrinivasan, Dafna, and Praveen. Thanks a lot to you Pablo :)
@@ -11,7 +11,7 @@ More have been achieved than I expected. The following people lead respective of
   <img width="400px" src="https://cloud.githubusercontent.com/assets/1420189/26642019/9b9a997a-462c-11e7-8149-57f8fa4efe04.jpg" alt="Schematic image"/>
 </p>
 
-#### In Paris
+### In Paris
 The French team met up the following Tuesday evening to debrief and redirect our efforts. We are organizing so new comers can take the place they wish in the project.
 
 * The **French dev team** (Nicolas, Lucas & others) recently has limited availability due to French legislative elections and recently moving into new job. They were cheerful to the news of new comers and are ready to give review, guidance, and to accept incoming pull requests in an agile way. Documentation for [audio denoising](../issues/29) is also available, it could be interesting for a possible telegram bot ;)
@@ -44,5 +44,38 @@ Above are also 2 nice photographs of the teams :D (please tell me if I must blur
 
 Best regards and big thanks to you !
 
+## Recording session with Marin
+As of June 7th, Marin and myself went to make some audio recording. We unfortunately bumped into 2 obstacles, which I report here so they serve as real use cases and we find ways to improve these aspects.
 
+### Google Chrome
+Chrome/Chromium is not supported by LinguaLibre.
 
+### Certificate expired
+Opening Firefox, we bumped into : 
+
+> The certificate expired on 5 juin 2017 à 16:02. The current time is 7 juin 2017 à 21:08.
+
+So I opened up an [/issues/43](../../issues/43)
+
+Despite looking online and digging into Firefox's `about:preferences#security`, I was not able to bypass this security.
+
+Marin was able to bypass.
+
++20mins.
+
+### Hardware not recognized
+On Marin's Windows 10, our external hardware (Focusrite, see [/README.md](../../README.md)) was not recognized. Lights are off.
+
+The pilote are installed, the hardware's light turns on !
+
++15mins.
+
+### Microphone works, but not in browser
+We failled to solve this one.
+
++20mins.
+
+### Proposal
+We overall lost 2 human-hours on this, and more importantly failed to record, failed to onboard a willful contributor (Marin).
+
+As both hardware and softwares (browsers, audio settings) compatibility is uncertain, it would be good to have a dedicated mini PC for the toolkit. EeePC-likes.
