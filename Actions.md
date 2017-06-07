@@ -55,7 +55,7 @@ Opening Firefox, we bumped into :
 
 > The certificate expired on 5 juin 2017 à 16:02. The current time is 7 juin 2017 à 21:08.
 
-So I opened up an [/issues/43](../../issues/43)
+So I opened up an [/issues/43](../../issues/43).
 
 Despite looking online and digging into Firefox's `about:preferences#security`, I was not able to bypass this security.
 
@@ -79,3 +79,5 @@ We failled to solve this one.
 We overall lost 2 human-hours on this, and more importantly failed to record, failed to onboard a willful contributor (Marin).
 
 As both hardware and softwares (browsers, audio settings) compatibility is uncertain, it would be good to have a dedicated mini PC for the toolkit. EeePC-likes.
+
+Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist from a solid academic source. See  [/issues/4](../../issues/4).
