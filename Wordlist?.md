@@ -42,8 +42,8 @@ find -iname '*.txt' -exec cat {} \; | grep -o '\w*' | awk '{a[$1]++}END{for(k in
 aš 39626
 ir 35938
 tai 33361
-tu 21th 28520
-kad toto 26213
+tu'21th 28520
+kad'toto 26213
 ...
 ```
 
@@ -56,8 +56,8 @@ Most sources provide wordlists with `<word> <number_of_apparitions>` such as :
 aš 39626
 ir 35938
 tai 33361
-tu 21th 28520
-kad toto 26213
+tu'21th 28520
+kad'toto 26213
 ...
 ```
 
@@ -72,7 +72,7 @@ sed  -E 's/ [0-9]+$//g' frequency-list.txt > words-list.txt
 aš
 ir
 tai
-tu 21th
-kad toto
+tu'21th
+kad'toto
 ...
 ```
