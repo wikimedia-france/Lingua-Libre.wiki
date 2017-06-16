@@ -21,7 +21,7 @@ Some research centers are curating the web to provide large corpuses to linguist
 ## From corpus to frequency data {item}{occurences}
 #### Characters frequency (+sorted!)
 ```
-$ grep -o '\S' myfile.txt | awk '{a[$1]++}END{for(k in a)print k,a[k]}' | sort > myoutput.txt
+$ grep -o '\S' myfile.txt | awk '{a[$1]++}END{for(k in a)print a[k],k}' | sort > myoutput.txt
 ```
 
 #### Space-separated Words frequency (+sorted!):
