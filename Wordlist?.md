@@ -78,15 +78,14 @@ kad'toto
 This final result is what you want for LinguaLibre.
 
 ## Splitting the file
-Files can be over 10k lines longs, thus not convenient to run recording sessions. Given 1000 recordings per hour via LinguaLibre and 3 hours sessions being quite good / intense, we recommend sub-files of : 
+Words-lists files generally are be over 10k lines long, thus not convenient to run recording sessions. Given 1000 recordings per hour via LinguaLibre and 3 hours sessions being quite good andintense, we recommend sub-files of : 
 - 1000 lines, so you use 1, 2 or 3 files per session ;
-- 3000 lines, so you use one file per session and kill it off
+- 3000 lines, so you use 1 file per session and kill it off like a warrior
 
+See [How to split a large text file into smaller files with equal number of lines in terminal?](https://stackoverflow.com/a/2016918)
 ```
 split -d -l 2000 FRA-mysource-words-list.txt  FRA-mysource-words-list-
 ```
-
-See [How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/a/2016918)
 
 ```
     $ split --help
