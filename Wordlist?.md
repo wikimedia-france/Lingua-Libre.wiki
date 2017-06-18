@@ -78,7 +78,9 @@ kad'toto
 This final result is what you want for LinguaLibre.
 
 ## Splitting the file
-
+[How to select range of line from file via terminal ?](https://stackoverflow.com/questions/83329/how-can-i-extract-a-predetermined-range-of-lines-from-a-text-file-on-unix) :
 ```
 sed -n 1,1999p words-list.txt > words-list-0001-1999.txt
 ```
+
+[How to split large text file into smaller files via terminal ?]()
