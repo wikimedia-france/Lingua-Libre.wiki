@@ -9,17 +9,17 @@ For lexicographic purposes as Wiktionary, rare words are as interesting as frequ
 
 **Consistency :** It is best to provide consistent audio data, with same neutral or enhousiastic tone and same speaker.
 
-**Lexicon range for learners :** For language learners and assuming learning via the most frequent words, a minimum vocabulary of 2000-2500 base-words is required to move the learner to autonomous level. Language teaching academics name this level the "threshold level". [CEFR's descriptor](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages)
+**Lexicon range for learners :** For language learners and assuming learning via the most frequent words, a minimum vocabulary of 2000-2500 base-words is required to move the learner to autonomous level. Language teaching academics name this level the "threshold level". The [CEFR (Common European Framework of Reference for Languages: Learning, Teaching, Assessment)](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages), Chinese's HSK and some academic statements lead to the following relation between lexicon size, CEFR level and competence :
 
-| Vocabulary(*) | CEFR's levels | CEFR's descriptors |
-| ------ | -- | -------------------------- |
+| Lexicon(*) | Levels | CEFR's descriptors |
+| ------ | -- | ----------------------------- |
 |    600 | A1 | "Basic user. Breakthrough or beginner". Survival communication, expressing basic needs.
 |  1,200 | A2 | "Basic user. Waystage or elementary"
 |  2,500 | B1 | "Independant user. Threshold or intermediate".
 |  5,000 | B2 | "Independant user. Vantage or upper intermediate"
 | 20,000 | C2 | "Mastery or proficiency". Native after graduation from highschool.
 
-(*) : Assuming the most frequent words learnt first.
+(*) : Assuming the most frequent word-families learnt first.
 
 ## Getting my corpus
 #### Download corpuses
