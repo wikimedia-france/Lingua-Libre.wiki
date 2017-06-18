@@ -4,4 +4,4 @@
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
 - [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
 - [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
-- [x] [How to download all files from one Commons category via Imker?](./Download_Commons_category)
+- [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
