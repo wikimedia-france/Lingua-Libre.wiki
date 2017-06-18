@@ -21,6 +21,10 @@ For lexicographic purposes as Wiktionary, rare words are as interesting as frequ
 
 (*) : Assuming the most frequent word-families learnt first.
 
+See also CEFR 5.2.1.1 : 
+
+![](https://i.stack.imgur.com/1fLE2.png)
+
 ## Getting my corpus
 #### Download corpuses
 You can download available corpuses in your language or collect your own corpus via some datamining.
