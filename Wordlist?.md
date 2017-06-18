@@ -76,3 +76,9 @@ kad'toto
 ...
 ```
 This final result is what you want for LinguaLibre.
+
+## Splitting the file
+
+```
+sed -n 1,1999p words-list.txt > words-list-0001-1999.txt
+```
