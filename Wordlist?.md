@@ -82,12 +82,11 @@ Files can be over 10k lines longs, thus not convenient to run recording sessions
 - 1000 lines, so you use 1, 2 or 3 files per session ;
 - 3000 lines, so you use one file per session and kill it off
 
-[How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/a/2016918)
-
 ```
 split -d -l 2000 FRA-mysource-words-list.txt  FRA-mysource-words-list-
-# FRA => your iso code ; mysource => your source ; words-list => type of list
 ```
+
+See [How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/a/2016918)
 
 ```
     $ split --help
