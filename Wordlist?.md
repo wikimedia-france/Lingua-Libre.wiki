@@ -83,7 +83,7 @@ This final result is what you want for LinguaLibre.
 sed -n 1,1999p words-list.txt > words-list-0001-1999.txt
 ```
 
-[How to split large text file into smaller files via terminal ?]()
+[Answer:How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/a/2016918)
 
 ```
 split -l 2000 words-list.txt
