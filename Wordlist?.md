@@ -1,11 +1,25 @@
 **Nutshell :** To start a recording session you needs 1. one LinguaLibre user, 2. one willing speaker, and 3. a list of items to record with one item by line. One item can be any easy to read sign, word, sentence or paragraph. The most common use-case is to record a comprehensive words list for your target language.<br>After reading this page you will be able to create your own frequency list, clean and split into easy-to-handle files.
 
 ## Some context
-**Priorities :** With limited recording abilities, it is better to use frequency list to record the most frequent words first. With unlimited recording abilities, the order doesn't matter much since we we assume that all the target list will eventually be recorded.
+**Priorities :** With limited recording abilities, it is better to use frequency list to record the most frequent words first. With unlimited recording abilities, the order doesn't matter much since we we assume that all the target words will eventually be recorded.
 
-**Corpus'purpose :** Written transcripts of spoken language such as films' subtitles are known to be better for language learning (see [SUBTLEX studies](https://en.wikipedia.org/wiki/Word_lists_by_frequency#SUBTLEX_movement)).
+**Corpus'purpose :** As for language's learning, written transcripts of spoken language such as films' subtitles are known to be better materials (see [SUBTLEX studies](https://en.wikipedia.org/wiki/Word_lists_by_frequency#SUBTLEX_movement), 2007).
 Other corpuses will also allows you to do a good work to provide audio recording.
-For lexicographic purposes as Wiktionary, rare words are as interesting as frequent words.
+For lexicographic purposes as Wiktionary, rare words are as interesting as frequent words, and the aim is to provide all items with their audio.
+
+**Consistency :** It is best to provide consistent audio data, with same neutral or enhousiastic tone and same speaker.
+
+**Lexicon range for learners :** For language learners and assuming learning via the most frequent words, a minimum vocabulary of 2000-2500 base-words is required to move the learner to autonomous level. Language teaching academics name this level the "threshold level". [CEFR's descriptor](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages)
+
+| Vocabulary(*) | CEFR's levels | CEFR's descriptors |
+| ------ | -- | -------------------------- |
+|    600 | A1 | "Basic user. Breakthrough or beginner". Survival communication, expressing basic needs.
+|  1,200 | A2 | "Basic user. Waystage or elementary"
+|  2,500 | B1 | "Independant user. Threshold or intermediate".
+|  5,000 | B2 | "Independant user. Vantage or upper intermediate"
+| 20,000 | C2 | "Mastery or proficiency". Native after graduation from highschool.
+
+(*) : Assuming the most frequent words learnt first.
 
 ## Getting my corpus
 #### Download corpuses
