@@ -9,7 +9,7 @@ For lexicographic purposes as Wiktionary, rare words are as interesting as frequ
 
 **Consistency :** It is best to provide consistent audio data, with same neutral or enhousiastic tone and same speaker.
 
-**Lexicon range for learners :** For language learners and assuming learning via the most frequent words, a minimum vocabulary of 2000-2500 base-words is required to move the learner to autonomous level. Language teaching academics name this level the "threshold level". The [CEFR (Common European Framework of Reference for Languages: Learning, Teaching, Assessment)](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages), Chinese's HSK and some academic statements lead to the following relation between lexicon size, CEFR level and competence :
+**Lexicon range for learners :** For language learners and assuming learning via the most frequent words, a minimum vocabulary of 2000-2500 base-words is required to move the learner to autonomous level. Language teaching academics name this level the "threshold level". The [CEFR (Common European Framework of Reference for Languages: Learning, Teaching, Assessment)](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) ([doc](https://rm.coe.int/1680459f97)), Chinese's HSK and some academic statements lead to the following relation between lexicon size, CEFR level and competence :
 
 | Lexicon(*) | Levels | CEFR's descriptors |
 | ------ | -- | ----------------------------- |
