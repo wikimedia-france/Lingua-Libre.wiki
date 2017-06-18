@@ -1,22 +1,27 @@
-**Nutshell :** The system needs one system-user, one speaker, and a list of items to record. One item by line. Items can be any easy to read paragraphs, sentences, words or sign. The most common use-case is to record a comprehensive words list for your target language. Also, for efficiency's sake, it is better to have a frequency list available to record first the most frequent words. After reading this page you will be able to create your own frequency list and cleaned up words list sorted by frequency.
+**Nutshell :** To start a recording session you needs 1. one LinguaLibre user, 2. one willing speaker, and 3. a list of items to record with one item by line. One item can be any easy to read sign, word, sentence or paragraph. The most common use-case is to record a comprehensive words list for your target language.<br>After reading this page you will be able to create your own frequency list and cleaned up words list sorted by frequency.
+
+## Some context
+**Priorities :** With limited recording abilities, it is better to use frequency listto record the most frequent words first. With unlimited recording abilities, the order 
+
+**Corpus'purpose :** Written transcripts of spoken language such as films' subtitles are known to be better for language learning (see [SUBTLEX studies](https://en.wikipedia.org/wiki/Word_lists_by_frequency#SUBTLEX_movement)).
+Other corpuses will also allows you to do a good work to provide audio recording.
 
 ## Getting my corpus
-#### Download or create ?
+#### Download corpuses
 You can download available corpuses in your language or collect your own corpus via some datamining.
 Corpuses are easily available for about 60 languages. 
 Corpuses for rare language are likely missing, you will likely have to do some data mining.
 
-For datamining, `Python` and other languages are your friends.
-Written transcripts of spoken language such as films' subtitles are known to be better for language learning (see [SUBTLEX studies](https://en.wikipedia.org/wiki/Word_lists_by_frequency#SUBTLEX_movement)).
-Other corpuses will also allows you to do a good work to provide audio recording.
 
-When you have a solid corpus with 2 millions words, you can process it so you get a **words frequency list**.
-
-#### Corpuses to download
 Some research centers are curating the web to provide large corpuses to linguists and netizens alike.
 * Jörg Tiedemann, 2009, [News from OPUS - A Collection of Multilingual Parallel Corpora with Tools and Interfaces](http://stp.lingfil.uu.se/~joerg/published/ranlp-V.pdf). In N. Nicolov and K. Bontcheva and G. Angelova and R. Mitkov (eds.) Recent Advances in Natural Language Processing (vol V), pages 237-248, John Benjamins, Amsterdam/Philadelphia
   * http://opus.lingfil.uu.se/OpenSubtitles2016.php
 
+#### Datamining and corpus processing
+For datamining, `Python` and other languages are your friends.
+
+#### Post-processing
+When you have a solid corpus with 2 millions words, you can process it so you get a **words frequency list**.
 
 ## From corpus to frequency data {item}{occurences}
 #### Characters frequency (+sorted!)
