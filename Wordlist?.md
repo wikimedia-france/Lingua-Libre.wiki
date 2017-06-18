@@ -84,3 +84,26 @@ sed -n 1,1999p words-list.txt > words-list-0001-1999.txt
 ```
 
 [How to split large text file into smaller files via terminal ?]()
+
+```
+split -l 2000 words-list.txt
+```
+
+```
+    $ split --help
+    Usage: split [OPTION] [INPUT [PREFIX]]
+    Output fixed-size pieces of INPUT to PREFIXaa, PREFIXab, ...; default
+    size is 1000 lines, and default PREFIX is `x'.  With no INPUT, or when INPUT
+    is -, read standard input.
+    
+    Mandatory arguments to long options are mandatory for short options too.
+      -a, --suffix-length=N   use suffixes of length N (default 2)
+      -b, --bytes=SIZE        put SIZE bytes per output file
+      -C, --line-bytes=SIZE   put at most SIZE bytes of lines per output file
+      -d, --numeric-suffixes  use numeric suffixes instead of alphabetic
+      -l, --lines=NUMBER      put NUMBER lines per output file
+          --verbose           print a diagnostic to standard error just
+                                before each output file is opened
+          --help     display this help and exit
+          --version  output version information and exit
+```
