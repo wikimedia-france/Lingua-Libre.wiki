@@ -81,3 +81,17 @@ We overall lost 2 human-hours on this, and more importantly failed to record, fa
 As both hardware and softwares (browsers, audio settings) compatibility is uncertain, it would be good to have a dedicated mini PC for the toolkit. EeePC-likes.
 
 Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist from a solid academic source. See  [/issues/4](../../issues/4).
+
+## 2017.07.17 meetup
+**With** : Hugo, Nicolas.
+**Actionables**
+- Clarify focus : 
+  - Lucas = langues de France, outreach dialects.
+  - Hugo = outreach i18n, github management.
+  - Nicolas = coding, technical presentations.
+  - Remi = outreach institutions, general presentations.
+- (Again) COLLECT WORDLISTS now, so we can record tomorrow.
+- (Again) PRODUCE recordings now ! Especially langues de France.
+
+**Put aside**
+- Wikibase upgrade. Currently no manpower, nor time, nor money on it = pure dream.
