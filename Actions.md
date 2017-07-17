@@ -85,7 +85,7 @@ Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist
 ## 2017.07.17 meetup
 **With** : Hugo, Nicolas.
 **Actionables**
-- Clarify focus : 
+- Clarify missions : 
   - Nicolas = coding, technical presentations.
   - Lucas = outreach dialects, production langues de France.
   - Hugo = outreach i18n, github management.
