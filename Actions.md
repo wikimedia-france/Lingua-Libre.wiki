@@ -86,9 +86,9 @@ Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist
 **With** : Hugo, Nicolas.
 **Actionables**
 - Clarify focus : 
-  - Lucas = langues de France, outreach dialects.
-  - Hugo = outreach i18n, github management.
   - Nicolas = coding, technical presentations.
+  - Lucas = outreach dialects, production langues de France.
+  - Hugo = outreach i18n, github management.
   - Remi = outreach institutions, general presentations.
 - (Again) COLLECT WORDLISTS now, so we can record tomorrow.
 - (Again) PRODUCE recordings now ! Especially langues de France.
