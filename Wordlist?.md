@@ -1,4 +1,10 @@
-**Nutshell :** To start a recording session you needs 1. one LinguaLibre user, 2. one willing speaker, and 3. a list of items to record with one item by line. One item can be any easy to read sign, word, sentence or paragraph. The most common use-case is to record a comprehensive words list for your target language.<br>After reading this page you will be able to create your own frequency list, clean and split into easy-to-handle files.
+**Nutshell :** To start a recording session you needs
+
+1. one LinguaLibre user, 
+2. one willing speaker, and 
+3. a list of items to record with one item by line. One item can be any easy to read sign, word, sentence or paragraph. The most common use-case is to record a comprehensive words list for your target language.
+
+After reading this page you will be able to create your own frequency list, clean and split into easy-to-handle files.
 
 ## Some context
 **Priorities :** With limited recording abilities, it is better to use frequency list to record the most frequent words first. With unlimited recording abilities, the order doesn't matter much since we we assume that all the target words will eventually be recorded.
