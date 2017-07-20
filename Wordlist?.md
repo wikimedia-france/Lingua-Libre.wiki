@@ -139,3 +139,13 @@ split -d -l 2000 FRA-mysource-words-list.txt  FRA-mysource-words-list-
 sed -n 1,1999p words-list.txt > words-list-0001-1999.txt
 ```
 -->
+
+### Counting lines of a file
+```
+wc -l filename.txt       # -l : lines
+```
+
+### See sample of a file
+```
+head -n 50 filename.txt       # -n : number of line
+```
