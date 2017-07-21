@@ -90,8 +90,14 @@ Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist
   - Lucas = outreach dialects, production langues de France.
   - Hugo = outreach i18n, github management.
   - Remi = outreach institutions, general presentations.
-- (Again) COLLECT WORDLISTS now, so we can record tomorrow.
+- (Again) COLLECT WORDLISTS now, so we can record tomorrow. See new git project.
 - (Again) PRODUCE recordings now ! Especially langues de France.
 
 **Put aside**
 - Wikibase upgrade. Currently no manpower, nor time, nor money on it = pure dream.
+
+## 2017.07.20 meetup
+    Complete me !
+**With** : Remy, Nicolas, Antoine, Hugo.
+**Actionables**
+- GRANTS: fill paperwork to obtain various external grants. See [#57](https://github.com/wikimedia-france/Lingua-Libre/issues/57)
