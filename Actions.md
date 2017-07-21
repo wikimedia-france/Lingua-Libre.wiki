@@ -100,4 +100,6 @@ Note : Aside, we also spent 1 hours successfully gathering FRA (French) wordlist
     Complete me !
 **With** : Remy, Nicolas, Antoine, Hugo.
 **Actionables**
-- GRANTS: fill paperwork to obtain various external grants. See [#57](https://github.com/wikimedia-france/Lingua-Libre/issues/57)
+- Grants: fill paperwork to obtain various external grants. See [#57](https://github.com/wikimedia-france/Lingua-Libre/issues/57) (@Hugo, @Remi)
+- WordsLists : [Lingua-Libre-Lists](https://github.com/hugolpz/Lingua-Libre-Lists), a repository to collect relevant wordslist to use LinguaLibre.fr onboarding, is under cristalisation. (@Hugo)
+- (add key point of the meetup here)
