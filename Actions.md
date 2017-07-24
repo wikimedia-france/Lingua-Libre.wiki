@@ -62,6 +62,7 @@ Best regards and big thanks to you !
 ## 2017.07.20 meetup
     Complete me !
 **With** : Remy, Nicolas, Antoine, Hugo.
+
 **Actionables**
 - [#57](https://github.com/wikimedia-france/Lingua-Libre/issues/57) Grants: fill paperwork to obtain various external grants. See  (@Hugo, @Remi)
 - [#4](https://github.com/wikimedia-france/Lingua-Libre/issues/4) WordsLists : [Lingua-Libre-Lists](https://github.com/hugolpz/Lingua-Libre-Lists), a repository to collect relevant wordslist to use LinguaLibre.fr onboarding, is under cristalisation. (@Hugo)
