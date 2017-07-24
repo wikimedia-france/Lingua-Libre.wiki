@@ -1,4 +1,4 @@
-- [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (screenshot and photograph)
+- [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (with step by step screenshot)
 - [ ] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
 - [x] [How to denoise with SoX ?](./SoX)
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
