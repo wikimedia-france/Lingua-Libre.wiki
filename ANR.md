@@ -29,6 +29,9 @@
 | Wikimedia France         | Open data, Community management, Editathon
 | Centre de Recherche Interdisciplinaire | Teaching innovation, Elearning
 | Unesco      | Economic, culture
+| OIF | Reseau francophonie, langues du monde
+| M. de la Culture | Culture
+
 
 ### INALCO
 - **Full name:** Institut National des Langues et Civilisations Orientales
