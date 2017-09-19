@@ -4,10 +4,13 @@
 - [ ] 0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
 - [ ] 1. H,R,M: To get partners support > Write down "Exploration for ANR grant" power point
 - [ ] 3. a) Notify the CA.
-- [ ] . b) H,R,M: List on-the-ground individual partners (doers), write private call for support
+- [ ] . b) H,R,M: **emails** of  List on-the-ground individual partners (doers), write private call for support
 - [ ] 3. H,R,M: List institutional individual partners (top level management), write private call for support
 - [ ] 4. H,R,M: See who is supporting the ANR grant application
 - [ ] 5. H,R,M: Writing ANR application accordingly
+
+**Todo : **
+- [ ] R: share Strasbourg DFS2 presentation parper.
 
 ## Context
 ### Mission > statement
@@ -18,7 +21,7 @@
 > Currently, public institutions providing languages training publish their bilingual data on the form of copyrighted and closed access paper dictionaries.
 > How could we served better public and private actors ?
 > How to increase access and socio-economic impact ?
-> => We propose to migrate these knowledges to modern online storage system and public API. <=
+> => We propose to migrate these knowledges [data] to modern online storage system and public API. <=
 
 ## Potential partners
 
@@ -70,14 +73,14 @@
 
 ## Project realisation
 ### TEAM
-| Year  | Mission / Staff                 | Institution
-|----   |---- |----
-| 1,2   | Plateform Interface developer   | Wikimedia France
-| 1,2,3 | NLP lexicograph coordinator*    | Wikimedia France
-| 1,2   | Editathons coordinator          | Wikimedia France-INALCO
-| 1,2   | Field linguist French dialect   | Strasbourg
-| 2,3   | Mobile App programmer 1         | CRI
-| 2,3   | Mobile App programmer 2         | CRI
+| Year  | Mission / Staff                | Institution
+|----   |----                            |----
+| 1,2   | Plateform Interface developer  | Wikimedia France
+| 1,2,3 | NLP lexicograph coordinator*   | Wikimedia France
+| 1,2   | Editathons coordinator         | Wikimedia France-INALCO
+| 1,2   | Field linguist French dialect  | Strasbourg
+| 2,3   | Mobile App developer 1         | CRI
+| 2,3   | Mobile App developer 2         | CRI
 | 3     | Recording coordinator           | Wikimedia France
 
 50k€/p/year + 100k€ for freelances.
@@ -115,3 +118,6 @@ ROI : 50k€ / language migration to API economy.
 | openaccess | Creating public API for major French dialects
 | software   | Creating bilingual learning application for major economic languages
 | software   | Creating bilingual learning application for major French dialects
+
+## Thanks
+<Logos Wikipedia>
