@@ -9,12 +9,19 @@
 - [ ] 4. H,R,M: See who is supporting the ANR grant application
 - [ ] 5. H,R,M: Writing ANR application accordingly
 
-
-### Mission statement
+## Context
+### Mission > statement
+<!-- Catchphrase ?-->
 "Bring French language institutes' lexical data into the 21st century API economy"
 
+### Problem statement
+> Currently, public institutions providing languages training publish their bilingual data on the form of copyrighted and closed access paper dictionaries.
+> How could we served better public and private actors ?
+> How to increase access and socio-economic impact ?
+> => We propose to migrate these knowledges to modern online storage system and public API. <=
 
-### Partner / Skills set
+## Potential partners
+
 | Partner Institution | Expertise
 | ----        | ----
 | INALCO      | Langues du Monde
@@ -22,12 +29,6 @@
 | Wikimedia France         | Open data, Community management, Editathon
 | Centre de Recherche Interdisciplinaire | Teaching innovation, Elearning
 | Unesco      | Economic, culture
-
-### Problem statement
-"Currently, public institutes providing languages training publish their bilingual data on the form of copyrighted paper dictionary.
-How could we served public and private actors actors, increase access and socio-economic impact ?
-We propose to migrate these knowledges to modern online storage system and public API."
-<!-- Catchphrase ?-->
 
 ### INALCO
 - **Full name:** Institut National des Langues et Civilisations Orientales
@@ -64,18 +65,19 @@ We propose to migrate these knowledges to modern online storage system and publi
 - **Network:**
 - **Site:**
 
+## Project realisation
 ### TEAM
 | Year  | Mission / Staff                 | Institution
 |----   |---- |----
-| 1,2   | Wikibase interfacing developer  | Wikimedia France
+| 1,2   | Plateform Interface developer   | Wikimedia France
+| 1,2,3 | NLP lexicograph coordinator*    | Wikimedia France
 | 1,2   | Editathons coordinator          | Wikimedia France-INALCO
-| 1,2,3 | NLP lexicon coordinator*        | Wikimedia France
 | 1,2   | Field linguist French dialect   | Strasbourg
-| 2,3   | Elearning projects coordinator  | CRI
-| 2,3   | Mobile App developper           | CRI
+| 2,3   | Mobile App programmer 1         | CRI
+| 2,3   | Mobile App programmer 2         | CRI
 | 3     | Recording coordinator           | Wikimedia France
 
-+ 100k€ for freelances.
+50k€/p/year + 100k€ for freelances.
 
 Sum required : 800K€
 
