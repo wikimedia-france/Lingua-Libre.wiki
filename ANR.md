@@ -4,6 +4,7 @@
 > Call starts : Thursday 14 September 2017<br>
 > Call ends : Thursday 26 October 2017 13:00
 
+![Intro](https://i.stack.imgur.com/bOFzs.png)
 
 ### Planning :
 - [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
