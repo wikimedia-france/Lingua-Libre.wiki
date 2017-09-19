@@ -28,7 +28,7 @@
 
 | Partner Institution | Expertise | Doers / Chief
 | ----        | ----  |----
-| INALCO      | Langues du Monde | ivansmil@gmail.com & 
+| INALCO      | Langues du Monde | Expert : ivansmil@g----.com<br>patrice.pognan@g----.com<br>[Bosses](http://www.inalco.fr/institut/presidence-conseils-commissions/presidence): Publications: Huguette.Rigot@, Numériques: Luc.Deheuvels@
 | Université de Strasbourg | Alsacien, French dialectes
 | Wikimedia France         | Open data, Community management, Editathon
 | Centre de Recherche Interdisciplinaire | Teaching innovation, Elearning
