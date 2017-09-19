@@ -1,5 +1,10 @@
 ## Exploration for partnership and ANR grant application
 
+> Generic call for proposals http://lsh.re/1J8A5<br>
+> Call starts : Thursday 14 September 2017<br>
+> Call ends : Thursday 26 October 2017 13:00
+
+
 ### Planning :
 - [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
 - [ ] 2. H,R,M: `Prepare` for partners research
@@ -16,12 +21,12 @@
 ## Context
 ### Mission > statement
 <!-- Catchphrase ?-->
-"Bring French language institutes' lexical data into the 21st century API economy"
+> "Bring French language institutes' lexical data into the 21st century API economy"
 
 ### Problem statement
-> Currently, public institutions providing languages training publish their bilingual data on the form of copyrighted and closed access paper dictionaries.
-> How could we served better public and private actors ?
-> How to increase access and socio-economic impact ?
+> Currently, public institutions providing languages training publish their bilingual data on the form of copyrighted and closed access paper dictionaries.<br>
+> How could we served better public and private actors ?<br>
+> How to increase access and socio-economic impact ?<br>
 > => We propose to migrate these knowledges [data] to modern online storage system and public API. <=
 
 ## Potential partners
