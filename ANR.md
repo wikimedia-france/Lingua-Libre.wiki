@@ -1,3 +1,5 @@
+## Exploration for partnership and ANR grant application
+
 ### Planning :
 - [ ] 0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
 - [ ] 1. H,R,M: Write down "Exploration for ANR grant" presentation
@@ -7,8 +9,6 @@
 - [ ] 4. H,R,M: See who is supporting the ANR grant application
 - [ ] 5. H,R,M: Writing ANR application accordingly
 
-
-### Exploration for partnership and ANR grant application
 
 ### Mission statement
 "Bring French language institutes' lexical data into the 21st century API economy"
