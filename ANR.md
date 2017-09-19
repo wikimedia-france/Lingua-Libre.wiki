@@ -1,11 +1,12 @@
 ## Exploration for partnership and ANR grant application
 
 ### Planning :
-- [ ] 0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
-- [ ] 1. H,R,M: To get partners support > Write down "Exploration for ANR grant" power point
-- [ ] 3. a) Notify the CA.
-- [ ] . b) H,R,M: **emails** of  List on-the-ground individual partners (doers), write private call for support
-- [ ] 3. H,R,M: List institutional individual partners (top level management), write private call for support
+- [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
+- [ ] 2. H,R,M: `Prepare` for partners research
+  - [ ] H,R,M: `Write` content of "Exploration for ANR grant" power point
+  - [ ] H,R,M: `Contacted` WMfr's CA : Pyb, Marin. Power point à leur mettre en copie.
+  - [ ] H,R,M: **`Emails > Doers`** individual partners, friendly-private notification & call for support
+  - [ ] H,R,M: **`Emails > Bosses`** individual partners, formal-private notification & call for support
 - [ ] 4. H,R,M: See who is supporting the ANR grant application
 - [ ] 5. H,R,M: Writing ANR application accordingly
 
