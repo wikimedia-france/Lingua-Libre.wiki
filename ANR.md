@@ -1,4 +1,4 @@
-## Exploration for partnership and ANR grant application
+**Exploration for partnership and ANR grant application**
 
 > Generic call for proposals http://lsh.re/1J8A5<br>
 > Call starts : Thursday 14 September 2017<br>
@@ -8,13 +8,14 @@
 
 ### Planning :
 - [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
-- [ ] 2. H,R,M: `Prepare` for partners research
-  - [ ] H,R,M: `Write` content of "Exploration for ANR grant" power point
-  - [ ] H,R,M: `Contacted` WMfr's CA : Pyb, Marin. Power point à leur mettre en copie.
+- [ ] 2. H,R,M: `Prepare` for partnerships
+  - [x] H,R,M: `Write` content of "Exploration for ANR grant" power point
+  - [x] H,R,M: `Contacted` WMfr's CA : Pyb, Marin.
+  - [ ] Power point à leur mettre en copie.
   - [ ] H,R,M: **`Emails > Doers`** individual partners, friendly-private notification & call for support
   - [ ] H,R,M: **`Emails > Bosses`** individual partners, formal-private notification & call for support
-- [ ] 4. H,R,M: See who is supporting the ANR grant application
-- [ ] 5. H,R,M: Writing ANR application accordingly
+- [ ] 4. H,R,M: `Evaluate` partners supports for the grant application
+- [ ] 5. H,R,M: `Writing` 4-pages ANR application accordingly
 
 **Todo : **
 - [ ] R: share Strasbourg DFS2 presentation parper.
