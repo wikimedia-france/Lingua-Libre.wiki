@@ -19,9 +19,9 @@
 | ----        | ----
 | INALCO      | Langues du Monde
 | Université de Strasbourg | Alsacien, French dialectes
-| Wikimedia France         | Editathon & open data
-| Centre de Recherche Interdisciplinaire | Elearning & teaching innovation
-| Unesco      | 
+| Wikimedia France         | Open data, Community management, Editathon
+| Centre de Recherche Interdisciplinaire | Teaching innovation, Elearning
+| Unesco      | Economic, culture
 
 ### Problem statement
 "Currently, public institutes providing languages training publish their bilingual data on the form of copyrighted paper dictionary.
