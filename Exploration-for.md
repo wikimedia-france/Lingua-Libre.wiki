@@ -1,0 +1,112 @@
+### Planning :
+0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
+1. H,R,M: Write down "Exploration for ANR grant" presentation
+2. a) Notify the CA.
+2. b) H,R,M: List on-the-ground individual partners (doers), write private call for support
+3. H,R,M: List institutional individual partners (top level management), write private call for support
+4. H,R,M: See who is supporting the ANR grant application
+5. H,R,M: Writing ANR application accordingly
+
+
+### Exploration for partnership and ANR grant application
+
+### Mission statement
+"Bring French language institutes' lexical data into the 21st century API economy"
+
+
+### Partner / Skills set
+| Partner Institution | Expertise
+| ----        | ----
+| INALCO      | Langues du Monde
+| Université de Strasbourg | Alsacien, French dialectes
+| Wikimedia France         | Editathon & open data
+| Centre de Recherche Interdisciplinaire | Elearning & teaching innovation
+| Unesco      | 
+
+### Problem statement
+"Currently, public institutes providing languages training publish their bilingual data on the form of copyrighted paper dictionary.
+How could we served public and private actors actors, increase access and socio-economic impact ?
+We propose to migrate these knowledges to modern online storage system and public API."
+<!-- Catchphrase ?-->
+
+### INALCO
+- **Full name:** Institut National des Langues et Civilisations Orientales
+- **Strength:** expert knowledge on 105 major world languages
+- **Demographic:** 400 bilingual experts, 8000 students
+- **Network:** richest language institute worldwide
+- **Site:** http://inalco.fr
+
+### Univ. of Strasbourg
+- **Full name:** University of Strasbourg
+- **Strength:** expert know-how for regional languages protection & promotion
+- **Demographic:** regional language experts, 2 millions daily speakers
+- **Network:** connected to the European Institutions
+- **Site:** https://unistra.fr
+
+### Wikimedia France
+- **Full name:** Association Wikimedia France (1901)
+- **Strength:** expert know-how for editathons, open data, rapid prototyping while sciences friendly
+- **Demographic:** top level network of +4000 editors, in France alone
+- **Network:** part of Wikimedia movement, parnerships with academia
+- **Site:** https://wikimedia.fr
+
+### CRI Paris
+- **Full name:**  Centre de Recherche Interdisciplinaire
+- **Strength:** expert researches and innovation in teaching and e-learning
+- **Demographic:** teachers & developeurs prototyping new way of teaching
+- **Network:** missionned by French MoE to brainstorm on the futur of education in France
+- **Site:** http://cri-paris.org
+
+### Unesco > Language department
+- **Full name:**
+- **Strength:**
+- **Demographic:**
+- **Network:**
+- **Site:**
+
+### TEAM
+| Year  | Mission / Staff                 | Institution
+|----   |---- |----
+| 1,2   | Wikibase interfacing developer  | Wikimedia France
+| 1,2   | Editathons coordinator          | Wikimedia France-INALCO
+| 1,2,3 | NLP lexicon coordinator*        | Wikimedia France
+| 1,2   | Field linguist French dialect   | Strasbourg
+| 2,3   | Elearning projects coordinator  | CRI
+| 2,3   | Mobile App developper           | CRI
+| 3     | Recording coordinator           | Wikimedia France
+
++ 100k€ for freelances.
+
+Sum required : 800K€
+
+### ANR application
+- **Dates:**
+- **HR:** 1 staff wikimedia France, 1 month.
+
+### Mission > Scope
+Digitalizing bilingual dictionaries in OpenData for :
+- 10 major no european languages (Inalco)
+- 5 major endangered French dialects (local experts)
+
+### Mission > Cycles
+Repeatition for 15 languages :
+- data collection >10k words/language and going
+- community management, training, know-how transmission
+- Open data website (Wikidata)
+- Open API (Wikidata)
+- 1 language learning mobile application
+ROI : 50k€ / language migration to API economy.
+
+### Mission
+| Type       | Contribution
+| ----       | ----
+| know-how   | Training in-house academics to Wikidata-lexicographic editing
+| know-how   | Training in-house academics to massive audio recording
+| know-how   | Creating in-house communities of contributing-students
+| know-how   | Creating online community of contributing netizen editors
+| opendata   | Collecting bilingual learning material for major economic languages
+| opendata   | Collecting bilingual learning material for major French dialects
+| openaccess | Creating public API for major economic languages
+| openaccess | Creating public API for major French dialects
+| software   | Creating bilingual learning application for major economic languages
+| software   | Creating bilingual learning application for major French dialects
