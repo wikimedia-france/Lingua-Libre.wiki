@@ -17,7 +17,7 @@
 - [ ] 4. H,R,M: `Evaluate` partners supports for the grant application
 - [ ] 5. H,R,M: `Writing` 4-pages ANR application accordingly
 
-**Todo : **
+**Todo :**
 - [ ] R: share Strasbourg DFS2 presentation parper.
 
 ## Context
