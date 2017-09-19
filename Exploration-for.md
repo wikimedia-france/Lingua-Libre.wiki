@@ -1,11 +1,11 @@
 ### Planning :
-0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
-1. H,R,M: Write down "Exploration for ANR grant" presentation
-2. a) Notify the CA.
-2. b) H,R,M: List on-the-ground individual partners (doers), write private call for support
-3. H,R,M: List institutional individual partners (top level management), write private call for support
-4. H,R,M: See who is supporting the ANR grant application
-5. H,R,M: Writing ANR application accordingly
+- [ ] 0. H,R,M: Clarify Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
+- [ ] 1. H,R,M: Write down "Exploration for ANR grant" presentation
+- [ ] 2. a) Notify the CA.
+- [ ] 2. b) H,R,M: List on-the-ground individual partners (doers), write private call for support
+- [ ] 3. H,R,M: List institutional individual partners (top level management), write private call for support
+- [ ] 4. H,R,M: See who is supporting the ANR grant application
+- [ ] 5. H,R,M: Writing ANR application accordingly
 
 
 ### Exploration for partnership and ANR grant application
