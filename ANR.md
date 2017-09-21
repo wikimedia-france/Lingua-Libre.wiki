@@ -35,7 +35,7 @@
 
 | Core partners | Expertises | Contacts
 | ----        | ----  |----
-| [INALCO](http://inalco.fr)      | Langues du Monde | Experts : ivansmil@g----.com<br>patrice.pognan@g----.com<br>[Bosses](http://www.inalco.fr/institut/presidence-conseils-commissions/presidence): Publications: Huguette.Rigot@, Numériques: Luc.Deheuvels@
+| [INALCO](http://inalco.fr)      | Langues du Monde | Experts : ivansmil@g----.com<br>patrice.pognan@g----.com<br>[Bosses](http://www.inalco.fr/institut/presidence-conseils-commissions/presidence): Publications: Huguette.Rigot@, Numériques: Luc.Deheuvels@,<br>[Appuie recherche](http://www.inalco.fr/recherche/appui-activite-scientifique/appels-projets-recherche) : nicole.heily@---.fr (tous projets), Appuie ANR: asli.denningerconsigney@---.fr (UE. et ANR)
 | [Wikimedia France](http://wikimedia.fr)         | Open data, Community management, Editathon, Langues de France | <br>Field: remy.gerbet@---.fr,<br>mathieu.denel@---.fr<br>Boss: cyrille.bertin@---.fr
 | [Centre de Recherche Interdisciplinaire](http://cri-paris.org) | Teaching innovation, e-learning | Expert : hugo.lopez@---.org<br>Boss: Amodsen.chotia@---.org, 
 
