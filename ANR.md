@@ -46,7 +46,7 @@
 | OIF | Reseau francophonie, langues du monde
 | M. de la Culture | Culture
 
-
+Pour les relais administratifs : [page 6/6](www.sorbonne-paris-cite.fr/fr/download/2247)
 ### INALCO
 - **Full name:** Institut National des Langues et Civilisations Orientales
 - **Strength:** expert knowledge on 105 major world languages
