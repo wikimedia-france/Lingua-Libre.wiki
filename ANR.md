@@ -33,12 +33,15 @@
 
 ## Potential partners
 
-| Partner Institution | Expertise | Doers / Chief
+| Core partners | Expertises | Contacts
 | ----        | ----  |----
-| INALCO      | Langues du Monde | Expert : ivansmil@g----.com<br>patrice.pognan@g----.com<br>[Bosses](http://www.inalco.fr/institut/presidence-conseils-commissions/presidence): Publications: Huguette.Rigot@, Numériques: Luc.Deheuvels@
+| [INALCO](http://inalco.fr)      | Langues du Monde | Experts : ivansmil@g----.com<br>patrice.pognan@g----.com<br>[Bosses](http://www.inalco.fr/institut/presidence-conseils-commissions/presidence): Publications: Huguette.Rigot@, Numériques: Luc.Deheuvels@
+| [Wikimedia France](http://wikimedia.fr)         | Open data, Community management, Editathon, Langues de France | <br>Field: remy.gerbet@---.fr,<br>mathieu.denel@---.fr<br>Boss: cyrille.bertin@---.fr
+| [Centre de Recherche Interdisciplinaire](http://cri-paris.org) | Teaching innovation, e-learning | Expert : hugo.lopez@---.org<br>Boss: Amodsen.chotia@---.org, 
+
+| Network | Expertise | Doers / Chief
+| ----        | ----  |----
 | Université de Strasbourg | Alsacien, French dialectes
-| Wikimedia France         | Open data, Community management, Editathon
-| Centre de Recherche Interdisciplinaire | Teaching innovation, Elearning
 | Unesco      | Economic, culture
 | OIF | Reseau francophonie, langues du monde
 | M. de la Culture | Culture
