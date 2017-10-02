@@ -20,7 +20,8 @@
 **Todo :**
 - [ ] R: share Strasbourg DFS2 presentation parper.
 
-## Context
+## Synthèse du projet  
+
 ### Mission > statement
 <!-- Catchphrase ?-->
 > "Bring French language institutes' lexical data into the 21st century API economy"
