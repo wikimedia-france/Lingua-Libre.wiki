@@ -1,16 +1,13 @@
-**Exploration for partnership and ANR grant application**
-
-> Generic call for proposals http://lsh.re/1J8A5<br>
-> Call starts : Thursday 14 September 2017<br>
-> Call ends : Thursday 26 October 2017 13:00
-
-![Intro](https://i.stack.imgur.com/bOFzs.png)
-
 ### Planning :
 - [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
+- [ ] Prepare directory 
+  - [ ] H: Create google directory
+  - [ ] H: Lire ANR call with detail
+  - [ ] H,R,M: `Write` content of "Exploration for ANR grant" power point
 - [ ] 2. H,R,M: `Prepare` for partnerships
-  - [x] H,R,M: `Write` content of "Exploration for ANR grant" power point
-  - [x] H,R,M: `Contacted` WMfr's CA : Pyb, Marin.
+  - [x] H: `Contact` WMfr's CA : Pyb, Marin.
+  - [ ] H,R,M: `Contact` INALCO : Ivan, Inalco grant team.
+  - [ ] H,R,M: `Contact` INALCO : Huguette, Deuheuvels, Patrice.
   - [ ] Power point à leur mettre en copie.
   - [ ] H,R,M: **`Emails > Doers`** individual partners, friendly-private notification & call for support
   - [ ] H,R,M: **`Emails > Bosses`** individual partners, formal-private notification & call for support
@@ -19,6 +16,14 @@
 
 **Todo :**
 - [ ] R: share Strasbourg DFS2 presentation parper.
+
+**Exploration for partnership and ANR grant application**
+
+> Generic call for proposals http://lsh.re/1J8A5<br>
+> Call starts : Thursday 14 September 2017<br>
+> Call ends : Thursday 26 October 2017 13:00
+
+![Intro](https://i.stack.imgur.com/bOFzs.png)
 
 ## Synthèse du projet  
 
