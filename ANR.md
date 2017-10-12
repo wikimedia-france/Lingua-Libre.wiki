@@ -1,7 +1,7 @@
 ### Planning :
 - [ ] 1. H,R,M: `Clarify` Hugo (CRI), Rémy (WMfr), Mathieu (WMfr) roles, places for coordination.
 - [ ] Prepare directory 
-  - [ ] H: Create google directory
+  - [x] H: Create google directory
   - [ ] H: Lire ANR call with detail
   - [ ] H,R,M: `Write` content of "Exploration for ANR grant" power point
 - [ ] 2. H,R,M: `Prepare` for partnerships
