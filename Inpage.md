@@ -1,4 +1,4 @@
-
+### Minimal
 Given an audio file Bazinga.mp3.
 
 **HTML:**
@@ -12,3 +12,6 @@ Given an audio file Bazinga.mp3.
       var sound = new Howl({ src: [ '/to/folder/Bazinga.mp3']});
       sound.play();
     });
+
+### References
+* https://howlerjs.com
