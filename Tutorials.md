@@ -1,5 +1,6 @@
 - [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (with step by step screenshot)
 - [ ] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
+- [ ] [How to play in webpages ?](./Inpage)
 - [x] [How to denoise with SoX ?](./SoX)
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
 - [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
