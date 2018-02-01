@@ -1,3 +1,4 @@
+
 ## What is SOX
 
 - [SoX](https://linux.die.net/man/1/sox) - Sound eXchange, the Swiss Army knife of audio manipulation
@@ -58,3 +59,4 @@ You can run this bash script as follows:
 
 ## See also
 - [How to batch split audio files wherever there is silence?](https://stackoverflow.com/questions/20014064/)
+- [RNNoise](https://people.xiph.org/~jm/demo/rnnoise/)
