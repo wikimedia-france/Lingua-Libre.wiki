@@ -1,5 +1,3 @@
-> Note: this hasn't been verified.
-
 # How to convert large batch of audios ?
 This is presented for shell users, based on Linux Ubuntu, a very common OS for developers.
 
