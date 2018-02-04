@@ -9,7 +9,7 @@ Given an audio file Bazinga.mp3.
 **Javascript:**
 
     $('.audio').on('click', function() {  
-      var sound = new Howl({ src: [ '/to/folder/Bazinga.mp3']});
+      var sound = new Howl({ src: [ '/to/folder/Bazinga.mp3','/to/folder/Bazinga.ogg' ]});
       sound.play();
     });
 
