@@ -1,3 +1,5 @@
+> Note: this hasn't been verified.
+
 How to batch convert audios ?
 
 ```
