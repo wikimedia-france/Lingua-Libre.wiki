@@ -1,33 +1,38 @@
 
-## What is SOX
+## Dependencies
 
 - [SoX](https://linux.die.net/man/1/sox) - Sound eXchange, the Swiss Army knife of audio manipulation
+- [FFmpeg](https://linux.die.net/man/1/ffmpeg) - ffmpeg video converter
+  - **-ss:** the time offset from beginning. (`h:m:s.ms`).
+  - **-t duration:** record or transcode duration seconds of audio/video.
 
 ## Denoise
-### Create noise file from silence + room's noise
+### Extract noise file from silence + room's noise
+Given a file with silence in it's first 0.3sec. :
 
     # sox in.ext out.ext trim {start: s.ms} {duration: s.ms}
     sox audio.wav noise-audio.wav trim 0 0.300     
     # or :
-    ffmpeg -i audio.wav -vn -ss 00:00:00 -t 00:00:00.300 noiseaud.wav
+    ffmpeg -i audio.wav -vn -ss 00:00:00 -t 00:00:00.300 noise-audio.wav
  
 ### Generate a noise profile in sox:
 
     sox noise-audio.wav -n noiseprof noise.prof
 
 ### Clean the noise from the audio
+Single file :
 
     sox audio.wav audio-clean.wav noisered noise.prof 0.21
+
+Batch of files:
+
+    mkdir -p ./clean;
+    for file in ./*.wav;do key=$(basename "$file" .wav); sox "$file" ./clean/"$key".wav noisered ./noise.prof 0.21; done;
+
 
 According to source : 
 
 > Change 0.21 to adjust the level of sensitivity in the sampling rates (I found 0.2-0.3 often provides best result).
-
-
-### Manuals
-**FFmpeg :**
-  - **-ss:** the time offset from beginning. (`h:m:s.ms`).
-   - **-t duration:** record or transcode duration seconds of audio/video.
 
 ### Sources
 - [How to denoise with SOX ?](https://stackoverflow.com/questions/44159621/)
