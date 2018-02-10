@@ -1,8 +1,16 @@
+### Text processing
+- [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
+- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
+
+### Recording session
 - [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (with step by step screenshot)
+
+### Download from commons
+- [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
+
+### Handling LinguaLibre audios
+- [x] [How to rename batch of audio files](./Renaming)
 - [x] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
 - [x] [How to play in webpages ?](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
 - [x] [How to denoise with SoX ?](./SoX)
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
-- [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
-- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
-- [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
