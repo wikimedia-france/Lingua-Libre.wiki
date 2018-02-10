@@ -5,6 +5,10 @@
 ### Recording session
 - [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (with step by step screenshot)
 
+### Manage files on LinguaLibre
+- [ ] Verify audios and remove bad ones
+- [ ] Confirm export to Wikimedia Commons
+
 ### Download from commons
 - [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
 
