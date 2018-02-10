@@ -26,11 +26,11 @@ For more, see `man lame`.
     done
 
 ## Metadata-based format conversion
-This example works on SWAC recorder audio files having the `SWAC_TEXT` metadata field. Inspect your files metadata via `avconv` to know about your case. Use `sed` to find and extract the needed value into a variable. In this exemple, we assume a folder with file `audio-0a6f36g.flac` and metadata `SWAC_TEXT    : 很`.
+This example works on SWAC recorder audio files having the `SWAC_TEXT` metadata field. In this exemple, we assume a folder with file `audio-0a6f36g.flac` and metadata `SWAC_TEXT    : 很`.
 
     for file in ./flac/*.flac
       do
-      key=$(avconv -i "$file" 2>&1 | sed -ne 's/.*SWAC_TEXT *: //p')
+      key=$(avconv -i "$file" 2>&1 | sed -ne 's/.*SWAC_TEXT *: //p')                # print metadata, assign SWAC_TEXT's value to variable.
       lame --abr 24    -m m -h --resample 22.05 "$file" "./new-24k/cmn-$key.mp3"    # ex: cmn-很.mp3 (24k abr)
       lame --cbr -b 96 -m m -h --resample 22.05 "$file" "./new-96k/cmn-$key.mp3"    # ex: cmn-很.mp3 (96k cbr)
     done
