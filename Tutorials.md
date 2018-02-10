@@ -8,7 +8,7 @@
 ### Download from commons
 - [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
 
-### Handling LinguaLibre audios
+### Batch edit of audios files
 - [x] [How to rename batch of audio files](./Renaming)
 - [x] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
 - [x] [How to denoise with SoX ?](./SoX)
