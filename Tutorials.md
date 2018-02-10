@@ -3,9 +3,10 @@
 - [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
 
 ### Recording session
+- [ ] How to create and define a speaker
 - [ ] [How to use LinguaLibre for Massive Open Audio Recording ?](./LinguaLibre?) (with step by step screenshot)
 
-### Manage files on LinguaLibre
+### Managing files on LinguaLibre
 - [ ] Verify audios and remove bad ones
 - [ ] Confirm export to Wikimedia Commons
 
