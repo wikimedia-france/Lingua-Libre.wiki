@@ -14,5 +14,5 @@
 - [x] [How to denoise with SoX ?](./SoX)
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
 
-### Web developements
+### Web integration
 - [x] [How to play in webpages ?](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
