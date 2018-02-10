@@ -11,6 +11,8 @@
 ### Handling LinguaLibre audios
 - [x] [How to rename batch of audio files](./Renaming)
 - [x] [How to convert batch of audio files into mp3 ?](./Convert_audios?) (or other)
-- [x] [How to play in webpages ?](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
 - [x] [How to denoise with SoX ?](./SoX)
 - [x] [How to fade-in fade-out with SoX ?](./SoX)
+
+### Web developements
+- [x] [How to play in webpages ?](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
