@@ -29,7 +29,7 @@ Print .flac's metadata :
 This example works on SWAC recorder audio files having the `SWAC_TEXT` metadata field. Inspect your files metadata via `avconv` to know about your case. Use `sed` to find and extract the needed value into a variable.
 
     ## from "audio-0a6f36g.flac" with human readable metadata, to well-named *.mp3
-    for file in ./flac/*.flac`
+    for file in ./flac/*.flac
       do
       key=$(avconv -i "$file" 2>&1 | sed -ne 's/.*SWAC_TEXT *: //p')
       lame --abr 24    -m m -h --resample 22.05 "$file" "./new/cmn-$key-24k.mp3"
