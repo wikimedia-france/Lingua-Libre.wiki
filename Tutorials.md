@@ -11,7 +11,7 @@
 - [ ] Confirm export to Wikimedia Commons
 
 ### Download from commons
-- [x] [How to download all files from one Commons category via Imker?](./Download-Commons-category)
+- [x] [How to download all files from one Commons category via Imker?](https://lingualibre.fr/wiki/Help:Download-Commons-category)
 
 ### Batch edit of audios files
 - [x] [How to rename batch of audio files](https://lingualibre.fr/wiki/Help:Renaming)
