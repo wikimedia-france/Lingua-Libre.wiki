@@ -1,6 +1,6 @@
 ### Text processing
-- [x] [How to convert batch of text files into a frequency list ?](./Wordlist%3F)
-- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](./Wordlist%3F#data-cleanup-to-lists-of-items)
+- [x] [How to convert batch of text files into a frequency list ?](https://lingualibre.fr/wiki/Help:How_to_create_a_wordlist_%3F) [old](./Wordlist%3F)
+- [x] [How to clean up a frequency list into a word list for Lingua Libre ?](https://lingualibre.fr/wiki/Help:How_to_create_a_wordlist_%3F) [old](./Wordlist%3F)
 
 ### Recording session
 - [ ] How to create and define a speaker
