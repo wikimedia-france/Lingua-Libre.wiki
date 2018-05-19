@@ -20,4 +20,4 @@
 - [x] [How to fade-in fade-out with SoX ?](https://lingualibre.fr/wiki/Help:SoX)
 
 ### Web integration
-- [x] [How to play in webpages ?]() [old](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
+- [x] [How to play in webpages ?](https://lingualibre.fr/wiki/Help:Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
