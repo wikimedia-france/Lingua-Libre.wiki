@@ -15,7 +15,7 @@
 
 ### Batch edit of audios files
 - [x] [How to rename batch of audio files](https://lingualibre.fr/wiki/Help:Renaming)
-- [x] [How to convert batch of audio files into mp3 ?]() [old](./Convert_audios?) (or other)
+- [x] [How to convert batch of audio files into mp3 ?](https://lingualibre.fr/wiki/Help:Convert_audios%3F) (or other)
 - [x] [How to denoise with SoX ?]() [old](./SoX)
 - [x] [How to fade-in fade-out with SoX ?]() [old](./SoX)
 
