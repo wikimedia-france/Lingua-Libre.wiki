@@ -16,8 +16,8 @@
 ### Batch edit of audios files
 - [x] [How to rename batch of audio files](https://lingualibre.fr/wiki/Help:Renaming)
 - [x] [How to convert batch of audio files into mp3 ?](https://lingualibre.fr/wiki/Help:Convert_audios%3F) (or other)
-- [x] [How to denoise with SoX ?]() [old](./SoX)
-- [x] [How to fade-in fade-out with SoX ?]() [old](./SoX)
+- [x] [How to denoise with SoX ?](https://lingualibre.fr/wiki/Help:SoX)
+- [x] [How to fade-in fade-out with SoX ?](https://lingualibre.fr/wiki/Help:SoX)
 
 ### Web integration
 - [x] [How to play in webpages ?]() [old](./Inpage) See [howlerjs.com](https://howlerjs.com) & [doc](https://github.com/goldfire/howler.js#documentation)
