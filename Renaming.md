@@ -1,1 +1,0 @@
-See https://lingualibre.fr/wiki/Help:Renaming
