@@ -1,1 +1,0 @@
-Moved to https://lingualibre.fr/wiki/LinguaLibre_talk:Events#Redefining_priorities
