@@ -1,8 +1,5 @@
 Welcome to the Lingua-Libre wiki!
 
-### To do
-* [Milestones > "Pre-Montreal"](../milestone/3)
-
 ### Developments ###
 - [Github.com/wikimedia-france/Lingua-Libre/issues/](https://github.com/wikimedia-france/Lingua-Libre/issues/) -- report issues, request enhancement
 
