@@ -1,1 +1,0 @@
-Migrated to https://lingualibre.fr/wiki/LinguaLibre:Coordinatin/ANR#
