@@ -5,4 +5,3 @@ Welcome to the Lingua-Libre wiki!
 
 ### Other pages
 * [/R&D](https://meta.wikimedia.org/wiki/Wikimédia_France/Groupes_de_travail/Groupes_thématiques/Lingua_Libre/R&D)
-* [/Agenda](https://meta.wikimedia.org/wiki/Wikimédia_France/Groupes_de_travail/Groupes_thématiques/Lingua_Libre/Agenda)
